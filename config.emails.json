@@ -1,0 +1,21 @@
+{
+  "contactEmails": [
+    "hello@fumecoworking.in"
+  ],
+  "primaryEmail": "hello@fumecoworking.in",
+  "emailSystemStatus": "CONFIGURED",
+  "features": {
+    "contactForm": "Enabled - /api/leads endpoint",
+    "nodemailer": "Installed - Ready to send emails",
+    "emailTemplates": "booking and contact templates",
+    "whatsappNotifications": "Enabled - sendLeadToWhatsApp"
+  },
+  "requiredEnvVars": {
+    "SMTP_HOST": "smtp.gmail.com",
+    "SMTP_PORT": "587",
+    "SMTP_USER": "fumecowork@gmail.com",
+    "SMTP_PASS": "App Password from Google (16 characters)",
+    "MAIL_FROM": "fumecowork@gmail.com"
+  },
+  "setupInstructions": "Get App Password from Google account, then add SMTP credentials to Vercel environment variables"
+}

@@ -1,0 +1,12 @@
+{
+  "buildCommand": "pnpm --dir artifacts/fume-coworking run build",
+  "outputDirectory": "artifacts/fume-coworking/dist/public",
+  "installCommand": "pnpm install --prod=false",
+  "env": {
+    "PORT": "3000",
+    "BASE_PATH": "/"
+  },
+  "rewrites": [
+    { "source": "/:path*", "destination": "/index.html" }
+  ]
+}
